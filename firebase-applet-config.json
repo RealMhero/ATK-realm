@@ -1,0 +1,13 @@
+{
+  "projectId": "akserver-th",
+  "appId": "1:752547006259:web:d647c1421fac58eeae6046",
+  "apiKey": "AIzaSyAkE8LwHZm2vq00Ex2IWSsgr_1KkRL9m-Y",
+  "authDomain": "akserver-th.firebaseapp.com",
+  "databaseURL": "https://akserver-th-default-rtdb.firebaseio.com",
+  "firestoreDatabaseId": "",
+  "storageBucket": "akserver-th.firebasestorage.app",
+  "messagingSenderId": "752547006259",
+  "measurementId": "G-YNPXPNLTN8",
+  "oAuthClientId": "",
+  "recaptchaSiteKey": ""
+}
